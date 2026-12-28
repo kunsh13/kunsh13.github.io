@@ -14,7 +14,7 @@
 - [Firebase Site ](https://kunsh13-iptv.firebaseapp.com/)       ```[not up to date]```
 
 
-- [Netlify Site](https://kunsh13.netlify.app/) <br><br>
+- [Netlify Site](https://kunsh13.netlify.app/) 
  [![Netlify Status](https://api.netlify.com/api/v1/badges/b649cddc-2888-4ee6-9391-fa6be667a902/deploy-status)](https://app.netlify.com/sites/kunsh13/deploys)
 - [Vercel Site](https://iptv13.vercel.app)
 
