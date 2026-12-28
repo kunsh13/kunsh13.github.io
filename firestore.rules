@@ -1,0 +1,455 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model (Project: iptv-01012027)
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: users
+// Document ID: {uid} (must equal authenticated user's request.auth.uid)
+// Fields:
+//   - uid: string (required, immutable, 1-128 chars) - Must equal request.auth.uid on create and match document ID
+//   - name: string | null (optional, mutable, max 120 chars) - User display name
+//   - email: string | null (optional, mutable, max 254 chars, valid email or empty string) - User email address (PII)
+//   - phoneNumber: string | null (optional, mutable, max 30 chars) - User phone number (PII)
+//   - photoURL: string | null (optional, mutable, max 500 chars, http/https URL or empty string) - User avatar URL
+//   - provider: string (required, mutable, 1-50 chars) - Auth provider ID (e.g., "google.com", "password", "phone")
+//   - givenName: string | null (optional, mutable, max 100 chars) - Google profile given_name
+//   - familyName: string | null (optional, mutable, max 100 chars) - Google profile family_name
+//   - emailVerified: bool (optional, mutable) - Firebase Auth emailVerified flag (display/metadata only; do not trust for authz)
+//   - googleUid: string | null (optional, mutable, max 128 chars) - Google provider UID
+//   - locale: string | null (optional, mutable, max 32 chars) - Google profile locale
+//   - hostedDomain: string | null (optional, mutable, max 254 chars) - Google Workspace hosted domain (hd)
+//   - authCreationTime: string | null (optional, mutable, max 64 chars) - Firebase Auth metadata.creationTime
+//   - authLastSignInTime: string | null (optional, mutable, max 64 chars) - Firebase Auth metadata.lastSignInTime
+//   - isNewUser: bool (optional, create-only / immutable on update) - AdditionalUserInfo.isNewUser
+//   - loginCount: int (optional, 1-10000000) - Must be 1 on create if present; on update unchanged, +1, or initialized to 1 if absent
+//   - plan: string (required, immutable for clients, 1-50 chars) - Must be "Free trial" on create; server/Admin SDK only to change
+//   - days: int (required, immutable for clients, 0-36500) - Must be 30 on create; server/Admin SDK only to change
+//   - chnlcount: int (required, immutable for clients, 0-100000) - Must be 50 on create; server/Admin SDK only to change
+//   - firstLoginAt: timestamp (required, immutable) - Must equal request.time on create
+//   - lastLoginAt: timestamp (required, mutable) - Must equal request.time on create and update
+//   - updatedAt: timestamp (optional, mutable) - Must equal request.time when present on create or when modified on update
+//   - premiumToken: string | null (optional, mutable, 1-64 chars when non-null) - Active API key token synced across devices (must be absent/null on create)
+//   - premiumPlan: string | null (optional, mutable, 1-50 chars when non-null) - Active API key plan name (must be absent/null on create and when premiumToken is absent/null)
+//   - premiumActivatedAt: timestamp | null (optional, mutable) - Must be a timestamp when premiumToken is non-null; must equal request.time when changed to non-null or when premiumToken changes to non-null
+//   - premiumDays: int | null (optional, mutable, 0-36500 when non-null) - Active API key duration in days (must be absent/null on create and when premiumToken is absent/null)
+//   - premiumChnlcount: int | null (optional, mutable, 0-100000 when non-null) - Active API key channel limit (must be absent/null on create and when premiumToken is absent/null)
+//
+// Subcollection: users/{uid}/history
+// Document ID: {eventId} (auto-generated ID for append-only audit log)
+// Fields:
+//   - uid: string (required, immutable, 1-128 chars) - Must equal request.auth.uid and match parent {uid}
+//   - event: string (required, immutable, enum) - One of 'signup', 'login', 'token_activate', 'token_delete'
+//   - timestamp: timestamp (required, immutable) - Must equal request.time on create
+//   - detail: string | null (optional, immutable, max 120 chars) - Short human-readable summary
+//   - plan: string | null (optional, immutable, max 50 chars) - Plan name associated with the event
+//   - token: string | null (optional, immutable, max 64 chars) - API key token associated with the event
+//   - chnlcount: int | null (optional, immutable, 0-100000) - Channel count associated with the event
+//   - days: int | null (optional, immutable, 0-36500) - Duration in days associated with the event
+//
+// Prototype Note (Spark Plan):
+//   - This app currently runs on the free Spark plan with no backend/Cloud Functions.
+//   - The owner client writes the optional premium* fields directly on API key activation and sets all 5 to null on delete.
+//   - PRODUCTION HARDENING: Move API key validation and premium* writes to Cloud Functions / Admin SDK and make these fields server-only.
+//
+// Access Patterns:
+//   - Users may ONLY read (get) their own users/{uid} document.
+//   - Listing the users collection is denied to prevent PII enumeration.
+//   - Users may create their own users/{uid} document once with default trial values (and no pre-populated non-null premium* fields).
+//   - Users may update ONLY allowed profile/session/premium-key-sync fields on their own document (entitlements, uid, firstLoginAt, and isNewUser are immutable; loginCount may remain unchanged, increment by 1, or initialize to 1 if missing).
+//   - Users may NOT delete their own document (server/Admin SDK only).
+//   - Users may read (get/list) and append (create) immutable audit entries strictly within their own users/{uid}/history subcollection; updates and deletes are denied.
+//   - All other collections, subcollections, and paths are denied by default.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request is from an authenticated user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the target document ID
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the authenticated user matches the existing document's uid field
+    function isDocOwner() {
+      return isAuthenticated() && request.auth.uid == resource.data.uid;
+    }
+
+    // Verify uid matches authenticated user on create
+    function uidUnchanged() {
+      return ('uid' in request.resource.data) &&
+        request.resource.data.uid == request.auth.uid;
+    }
+
+    // Verify uid is not modified on update
+    function uidNotModified() {
+      return ('uid' in request.resource.data) &&
+        request.resource.data.uid == resource.data.uid;
+    }
+
+    // Validate required fields exist on the resulting document
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the resulting document contains only allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate that specified fields remain unchanged on update
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // Validate URL format (must start with https:// or http://)
+    function isValidUrl(url) {
+      return url is string &&
+        (url.matches("^https://.*") || url.matches("^http://.*"));
+    }
+
+    // Validate email format
+    function isValidEmail(email) {
+      return email is string &&
+        email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // Validate optional/nullable string with length limit
+    function isValidNullableOptionalString(data, field, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    // Validate optional/nullable non-empty string with min/max length bounds
+    function isValidNullableOptionalNonEmptyString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string && data[field].size() >= minLen && data[field].size() <= maxLen);
+    }
+
+    // Validate optional boolean (if present, must be strictly bool)
+    function isValidOptionalBool(data, field) {
+      return !(field in data) || data[field] is bool;
+    }
+
+    // Validate optional integer within inclusive range (if present, must be strictly int)
+    function isValidOptionalIntRange(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        (data[field] is int && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    // Validate optional/nullable integer within inclusive range (if present and non-null, must be strictly int)
+    function isValidNullableOptionalIntRange(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is int && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    // Validate optional timestamp (if present, must be strictly timestamp)
+    function isValidOptionalTimestamp(data, field) {
+      return !(field in data) || data[field] is timestamp;
+    }
+
+    // Validate optional/nullable timestamp (if present and non-null, must be strictly timestamp)
+    function isValidNullableOptionalTimestamp(data, field) {
+      return !(field in data) ||
+        data[field] == null ||
+        data[field] is timestamp;
+    }
+
+    // Check whether a field is omitted or explicitly null
+    function isAbsentOrNull(data, field) {
+      return !(field in data) || data[field] == null;
+    }
+
+    // Validate optional/nullable email string (empty string allowed) with length limit
+    function isValidOptionalEmail(data, field, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string &&
+         data[field].size() <= maxLen &&
+         (data[field].size() == 0 || isValidEmail(data[field])));
+    }
+
+    // Validate optional/nullable http/https URL string (empty string allowed) with length limit
+    function isValidOptionalUrl(data, field, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string &&
+         data[field].size() <= maxLen &&
+         (data[field].size() == 0 || isValidUrl(data[field])));
+    }
+
+    // ===============================================================
+    // Domain Validators (users)
+    // ===============================================================
+
+    function allUserFields() {
+      return [
+        'uid',
+        'name',
+        'email',
+        'phoneNumber',
+        'photoURL',
+        'provider',
+        'givenName',
+        'familyName',
+        'emailVerified',
+        'googleUid',
+        'locale',
+        'hostedDomain',
+        'authCreationTime',
+        'authLastSignInTime',
+        'isNewUser',
+        'loginCount',
+        'plan',
+        'days',
+        'chnlcount',
+        'firstLoginAt',
+        'lastLoginAt',
+        'updatedAt',
+        'premiumToken',
+        'premiumPlan',
+        'premiumActivatedAt',
+        'premiumDays',
+        'premiumChnlcount'
+      ];
+    }
+
+    function premiumFields() {
+      return [
+        'premiumToken',
+        'premiumPlan',
+        'premiumActivatedAt',
+        'premiumDays',
+        'premiumChnlcount'
+      ];
+    }
+
+    // Ensure all optional premium* fields are absent or explicitly null
+    function hasNoActivePremiumFields(data) {
+      return isAbsentOrNull(data, 'premiumToken') &&
+        isAbsentOrNull(data, 'premiumPlan') &&
+        isAbsentOrNull(data, 'premiumActivatedAt') &&
+        isAbsentOrNull(data, 'premiumDays') &&
+        isAbsentOrNull(data, 'premiumChnlcount');
+    }
+
+    function requiredUserFields() {
+      return [
+        'uid',
+        'provider',
+        'plan',
+        'days',
+        'chnlcount',
+        'firstLoginAt',
+        'lastLoginAt'
+      ];
+    }
+
+    // Shared schema validator called in BOTH create and update rules
+    function isValidUser(data) {
+      return hasOnlyAllowedFields(allUserFields()) &&
+        hasRequiredFields(requiredUserFields()) &&
+        data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+        isValidNullableOptionalString(data, 'name', 120) &&
+        isValidOptionalEmail(data, 'email', 254) &&
+        isValidNullableOptionalString(data, 'phoneNumber', 30) &&
+        isValidOptionalUrl(data, 'photoURL', 500) &&
+        data.provider is string && data.provider.size() > 0 && data.provider.size() <= 50 &&
+        isValidNullableOptionalString(data, 'givenName', 100) &&
+        isValidNullableOptionalString(data, 'familyName', 100) &&
+        isValidOptionalBool(data, 'emailVerified') &&
+        isValidNullableOptionalString(data, 'googleUid', 128) &&
+        isValidNullableOptionalString(data, 'locale', 32) &&
+        isValidNullableOptionalString(data, 'hostedDomain', 254) &&
+        isValidNullableOptionalString(data, 'authCreationTime', 64) &&
+        isValidNullableOptionalString(data, 'authLastSignInTime', 64) &&
+        isValidOptionalBool(data, 'isNewUser') &&
+        isValidOptionalIntRange(data, 'loginCount', 1, 10000000) &&
+        data.plan is string && data.plan.size() > 0 && data.plan.size() <= 50 &&
+        data.days is int && data.days >= 0 && data.days <= 36500 &&
+        data.chnlcount is int && data.chnlcount >= 0 && data.chnlcount <= 100000 &&
+        data.firstLoginAt is timestamp &&
+        data.lastLoginAt is timestamp &&
+        isValidOptionalTimestamp(data, 'updatedAt') &&
+        isValidNullableOptionalNonEmptyString(data, 'premiumToken', 1, 64) &&
+        isValidNullableOptionalNonEmptyString(data, 'premiumPlan', 1, 50) &&
+        isValidNullableOptionalTimestamp(data, 'premiumActivatedAt') &&
+        isValidNullableOptionalIntRange(data, 'premiumDays', 0, 36500) &&
+        isValidNullableOptionalIntRange(data, 'premiumChnlcount', 0, 100000);
+    }
+
+    // Enforce initial ownership, default trial entitlements, initial loginCount, no pre-populated premium fields, and server timestamps on create
+    function isValidUserCreate(data, uid) {
+      return uidUnchanged() &&
+        data.uid == uid &&
+        data.plan == 'Free trial' &&
+        data.days == 30 &&
+        data.chnlcount == 50 &&
+        (!('loginCount' in data) || data.loginCount == 1) &&
+        hasNoActivePremiumFields(data) &&
+        data.firstLoginAt == request.time &&
+        data.lastLoginAt == request.time &&
+        (!('updatedAt' in data) || data.updatedAt == request.time);
+    }
+
+    // Allow loginCount to remain unchanged, initialize to 1 if missing on existing doc, or increment by exactly 1
+    function isValidLoginCountUpdate(data) {
+      return !('loginCount' in data.diff(resource.data).affectedKeys()) ||
+        (!('loginCount' in resource.data) && ('loginCount' in data) && data.loginCount == 1) ||
+        (('loginCount' in resource.data) && ('loginCount' in data) &&
+          resource.data.loginCount is int &&
+          data.loginCount == resource.data.loginCount + 1);
+    }
+
+    // Enforce consistency of client-synced premium key fields on update.
+    // NOTE: Spark-plan prototype allows owner clients to write these fields directly;
+    // move API key validation to Cloud Functions / Admin SDK for production hardening.
+    function isValidPremiumUpdate(data) {
+      let affected = data.diff(resource.data).affectedKeys();
+      let anyPremiumAffected = affected.hasAny(premiumFields());
+      let hasActiveToken = ('premiumToken' in data) && data.premiumToken != null;
+      let activatedAtChanged = affected.hasAny(['premiumActivatedAt']);
+      let tokenOrActivatedChanged = affected.hasAny(['premiumToken', 'premiumActivatedAt']);
+
+      return (!activatedAtChanged || isAbsentOrNull(data, 'premiumActivatedAt') || data.premiumActivatedAt == request.time) &&
+        (
+          hasActiveToken
+            ? (('premiumActivatedAt' in data) && data.premiumActivatedAt is timestamp &&
+               (!tokenOrActivatedChanged || data.premiumActivatedAt == request.time))
+            : (!anyPremiumAffected || hasNoActivePremiumFields(data))
+        );
+    }
+
+    // Enforce immutable entitlement/identity fields, loginCount transitions, premium key consistency, and server timestamp on update
+    function isValidUserUpdate(data) {
+      let immutableFields = ['uid', 'firstLoginAt', 'days', 'chnlcount', 'plan', 'isNewUser'];
+      let mutableFields = [
+        'name',
+        'email',
+        'phoneNumber',
+        'photoURL',
+        'provider',
+        'givenName',
+        'familyName',
+        'emailVerified',
+        'googleUid',
+        'locale',
+        'hostedDomain',
+        'authCreationTime',
+        'authLastSignInTime',
+        'loginCount',
+        'lastLoginAt',
+        'updatedAt',
+        'premiumToken',
+        'premiumPlan',
+        'premiumActivatedAt',
+        'premiumDays',
+        'premiumChnlcount'
+      ];
+      return uidNotModified() &&
+        areImmutableFieldsUnchanged(immutableFields) &&
+        data.diff(resource.data).affectedKeys().hasOnly(mutableFields) &&
+        isValidLoginCountUpdate(data) &&
+        isValidPremiumUpdate(data) &&
+        data.lastLoginAt == request.time &&
+        (!data.diff(resource.data).affectedKeys().hasAny(['updatedAt']) ||
+          (('updatedAt' in data) && data.updatedAt == request.time));
+    }
+
+    // ===============================================================
+    // Domain Validators (users/{uid}/history)
+    // ===============================================================
+
+    function allHistoryFields() {
+      return [
+        'uid',
+        'event',
+        'timestamp',
+        'detail',
+        'plan',
+        'token',
+        'chnlcount',
+        'days'
+      ];
+    }
+
+    function requiredHistoryFields() {
+      return [
+        'uid',
+        'event',
+        'timestamp'
+      ];
+    }
+
+    function isValidHistoryEvent(data, uid) {
+      return hasOnlyAllowedFields(allHistoryFields()) &&
+        hasRequiredFields(requiredHistoryFields()) &&
+        uidUnchanged() &&
+        data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+        data.uid == uid &&
+        data.event is string &&
+        data.event in ['signup', 'login', 'token_activate', 'token_delete'] &&
+        data.timestamp is timestamp &&
+        data.timestamp == request.time &&
+        isValidNullableOptionalString(data, 'detail', 120) &&
+        isValidNullableOptionalString(data, 'plan', 50) &&
+        isValidNullableOptionalString(data, 'token', 64) &&
+        isValidNullableOptionalIntRange(data, 'chnlcount', 0, 100000) &&
+        isValidNullableOptionalIntRange(data, 'days', 0, 36500);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{uid} {
+      // PII protection: only the document owner can get their own record; listing is disabled
+      allow get: if isOwner(uid);
+      allow list: if false;
+
+      // Single-time self-provisioning with strict schema and default trial values
+      allow create: if isOwner(uid) &&
+        isValidUser(request.resource.data) &&
+        isValidUserCreate(request.resource.data, uid);
+
+      // Profile/session updates only; trial/plan/ownership fields are strictly immutable
+      allow update: if isOwner(uid) &&
+        isDocOwner() &&
+        isValidUser(request.resource.data) &&
+        isValidUserUpdate(request.resource.data);
+
+      // Client deletes are disabled to prevent trial-reset abuse
+      allow delete: if false;
+
+      // Append-only chronological audit log scoped strictly to the document owner
+      match /history/{eventId} {
+        allow get: if isOwner(uid);
+        allow list: if isOwner(uid);
+        allow create: if isOwner(uid) &&
+          isValidHistoryEvent(request.resource.data, uid);
+        allow update: if false;
+        allow delete: if false;
+      }
+    }
+
+    // Default deny for all other documents and subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

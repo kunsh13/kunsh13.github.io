@@ -1,0 +1,9 @@
+# Never commit OAuth secrets or Firebase Admin service-account keys
+client_secret*.json
+*firebase-adminsdk*.json
+
+# Local tooling / temp files
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db

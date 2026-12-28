@@ -4,13 +4,31 @@
         "token": "abcd1234",
         "status": "online",
         "message": "Authentication successful",
-        "chnlcount":""
+        "chnlcount":"",
+        "days":""
     },
     {
         "name": "user",
         "token": "xyz5678",
         "status": "offline",
-        "message": "Authentication failed",
-        "chnlcount":"8"
+        "message": "Authentication for 8 channels",
+        "chnlcount":"8",
+        "days":"30"
+    },
+        {
+        "name": "user",
+        "token": "kunsh13",
+        "status": "online",
+        "message": "Authentication for all channels",
+        "chnlcount":"",
+        "days":"30"
+    },
+        {
+        "name": "Free trial",
+        "token": "Free",
+        "status": "online",
+        "message": "Authentication for 50 channels",
+        "chnlcount":"50",
+        "days":"30"
     }
 ]
