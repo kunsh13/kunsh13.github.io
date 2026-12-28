@@ -1,0 +1,1400 @@
+[
+    {
+        "name": "Welcome",
+        "category": "welcome",
+        "image": "img/welcome1.jpg",
+        "url": "img/1-airport-uk.mp3"
+    },
+    {
+        "name": "Aaj Tak",
+        "category": "news",
+        "image": "img/aajtak.webp",
+        "url": "https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "Aaj Tak HD",
+        "category": "news",
+        "image": "img/aajtakhd.jpg",
+        "url": "https://aajtakhdlive-amd.akamaized.net/hls/live/2014415/aajtakhd/aajtakhdlive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "ABP Hindi",
+        "category": "news",
+        "image": "img/abp.jpg",
+        "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master_720.m3u8"
+    },
+    {
+        "name": "Zee Rajasthan",
+        "category": "news",
+        "image": "img/zeejaipur2.jpg",
+        "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8"
+    },
+    {
+        "name": "Zee News",
+        "category": "news",
+        "image": "img/zeenews.jpg",
+        "url": "https://dknttpxmr0dwf.cloudfront.net/index_2.m3u8"
+    },
+    {
+        "name": "Zee Hindustan",
+        "category": "news",
+        "image": "img/zeehindustan.jpg",
+        "url": "https://d1hp2yai3k4ork.cloudfront.net/index_4.m3u8"
+    },
+    {
+        "name": "Zee Uttar Pradesh Uttarakhand",
+        "category": "news",
+        "image": "img/zeeuttrakhand.jpg",
+        "url": "https://duw35ict5q7th.cloudfront.net/index_3.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2ODg0NDEyMzd9.QsKLoUEWdwCsx1I0Plv54700XOLxdfsOe9v2F8ZSY-g"
+    },
+    {
+        "name": "Good News Today",
+        "category": "news",
+        "image": "img/gnt.jpg",
+        "url": "https://tezlive-amd.akamaized.net/hls/live/2016145/gnt/gntlive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "NewsX",
+        "category": "news",
+        "image": "img/newsx.jpg",
+        "url": "https://livetv.newsx.com/itv/itvnetwork7/playlist.m3u8"
+    },
+    {
+        "name": "Bharat Samachar",
+        "category": "news",
+        "image": "img/bharatsamachar.jpg",
+        "url": "https://idvd.multitvsolution.com/idvo/bharatsamachar.m3u8"
+    },
+    {
+        "name": "WION Live",
+        "category": "news",
+        "image": "img/wion.jpg",
+        "url": "https://d7x8z4yuq42qn.cloudfront.net/index_5.m3u8"
+    },
+    {
+        "name": "India Today",
+        "category": "news",
+        "image": "img/indiatoday.jpg",
+        "url": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "News 18 India",
+        "category": "news",
+        "image": "img/news18india.jpg",
+        "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8"
+    },
+    {
+        "name": "News 24",
+        "category": "news",
+        "image": "img/news24.webp",
+        "url": "https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8"
+    },
+    {
+        "name": "Times Now",
+        "category": "news",
+        "image": "img/timesnow_navbharat.jpg",
+        "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "IBC 24",
+        "category": "news",
+        "image": "img/IBC24.jpg",
+        "url": "https://ott-prasar.ibc24.in/master_1_TS-49410_3.m3u8"
+    },
+    {
+        "name": "India TV",
+        "category": "news",
+        "image": "img/indiatv2.jpg",
+        "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index_3.m3u8"
+    },
+    {
+        "name": "India Today",
+        "category": "news",
+        "image": "img/indiatoday2.jpg",
+        "url": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8"
+    },
+    {
+        "name": "Republic World",
+        "category": "news",
+        "image": "img/republiclive.png",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8"
+    },
+    {
+        "name": "Republic Hindi",
+        "category": "news",
+        "image": "img/republicbharat.jpg",
+        "url": "https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-275673/main.m3u8"
+    },
+    {
+        "name": "TV9 Bharatvarsh",
+        "category": "news",
+        "image": "img/tv9bharatvarsha.jpg",
+        "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_480p/chunks.m3u8"
+    },
+    {
+        "name": "Sudarshan News",
+        "category": "news",
+        "image": "img/sudarshan.jfif",
+        "url": "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1a1/mono.m3u8?hdnts=st=1733458043~exp=1733468843~acl=*~data=testdata~hmac=96f21654ad071ff2c71deca490744235b6fa03eb3da8d58658ea712d690e9377"
+    },
+    {
+        "name": "First India News",
+        "category": "news",
+        "image": "img/First-india-news-rajasthan_1-in.webp",
+        "url": "https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/chunks.m3u8"
+    },
+    {
+        "name": "NDTV India",
+        "category": "news",
+        "image": "img/ndtvindia.jpg",
+        "url": "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/ndtvindiamaster.m3u8"
+    },
+    {
+        "name": "NDTV 24x7",
+        "category": "news",
+        "image": "img/ndtv247.jpg",
+        "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8"
+    },
+    {
+        "name": "DD National",
+        "category": "news",
+        "image": "img/DD-national.webp",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8"
+    },
+    {
+        "name": "DD Bangla",
+        "category": "news",
+        "image": "img/DD-Bangla_2000.webp",
+        "url": "https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/2e9e32a4-c4f7-49c3-96d6-c4e3660c7e3f/2.m3u8"
+    },
+    {
+        "name": "DD India",
+        "category": "news",
+        "image": "img/DD-India.jpeg",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8"
+    },
+    {
+        "name": "DD Arunprabha",
+        "category": "news",
+        "image": "img/DD_Arun_Prabha_Launch.webp",
+        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index_3.m3u8"
+    },
+    {
+        "name": "DD News",
+        "category": "news",
+        "image": "img/DDnews.png",
+        "url": "https://playhls.media.nic.in/live/ddnews/index.m3u8"
+    },
+    {
+        "name": "DD Assam",
+        "category": "news",
+        "image": "img/ddk-guwahati-recruitment.jpg",
+        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8"
+    },
+    {
+        "name": "DD Bharti",
+        "category": "news",
+        "image": "img/DDbharti.jpg",
+        "url": "https://cdn-1.pishow.tv/live/10/master.m3u8"
+    },
+    {
+        "name": "Sansad TV",
+        "category": "news",
+        "image": "img/sansad.jpg",
+        "url": "https://playhls.media.nic.in/live/lstv/index.m3u8"
+    },
+    {
+        "name": "News 18 Lokmat",
+        "category": "news",
+        "image": "img/news18lokmat.jpg",
+        "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8?__hdnea__=st=1657888922~exp=1657975322~acl=/*~hmac=00f24a4a2a46c71b8fd157088ae5eef9f4a3fe2919549b53bb777e17678bfa2a"
+    },
+    {
+        "name": "Tribe TV",
+        "category": "regional",
+        "image": "img/tribeTV.png",
+        "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/tracks-v1a1/mono.m3u8"
+    },
+    {
+        "name": "Hornbill TV",
+        "category": "regional",
+        "image": "img/hornbill.jpg",
+        "url": "https://cdn.smartstream.video/smartstream-us/hornbill/hornbill/chunks.m3u8?nimblesessionid=2127707"
+    },
+    {
+        "name": "News Live",
+        "category": "regional",
+        "image": "img/newslive.jpg",
+        "url": "https://server.thelegitpro.in/northeastlive/northeastlive/tracks-v1/index.fmp4.m3u8"
+    },
+    {
+        "name": "Northeast live",
+        "category": "regional",
+        "image": "img/northeastlive.jpg",
+        "url": "https://server.thelegitpro.in/northeastlive/northeastlive/tracks-v1/index.fmp4.m3u8"
+    },
+    {
+        "name": "Pratidin Time",
+        "category": "regional",
+        "image": "img/PratidinTime.jpg",
+        "url": "https://server.thelegitpro.in/pratidintime/pratidintime/tracks-v1/index.fmp4.m3u8"
+    },
+    {
+        "name": "Kantipur Nepal",
+        "category": "regional",
+        "image": "img/kantipur.png",
+        "url": "https://ktvhdsg.ekantipur.com:8443/ktv_desktop_02347834/hd/playlist.m3u8"
+    },
+    {
+        "name": "Subrang",
+        "category": "movies",
+        "image": "img/subrang.jpg",
+        "url": "https://cdn61.liveonlineservices.com/hls/subrang.m3u8"
+    },
+    {
+        "name": "B4U Kadak",
+        "category": "movies",
+        "image": "img/b4ukadak.jpg",
+        "url": "https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8"
+    },
+    {
+        "name": "B4U Movies",
+        "category": "movies",
+        "image": "img/b4u-movies.png",
+        "url": "https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8"
+    },
+    {
+        "name": "Anjan - Hindi",
+        "category": "movies",
+        "image": "img/anjan.jpg",
+        "url": "https://anjantvevent.pc.cdn.bitgravity.com/anjantv/live/amlst:event_anjan_,b400,b800,b1024,b1200,b1500,b4000,.smil/chunklist_b4000000.m3u8"
+    },
+    {
+        "name": "Safari - Malayalam",
+        "category": "lifestyle",
+        "image": "img/safari.jpg",
+        "url": "https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8"
+    },
+    {
+        "name": "Clarity UHD 4K",
+        "category": "lifestyle",
+        "image": "img/clarity.png",
+        "url": "https://d6s2o8so4wk28.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-2vzmnn0zl3exh-prod/amgclarity4k/playlist.m3u8"
+    },
+    {
+        "name": "Love Nature",
+        "category": "lifestyle",
+        "image": "img/lovenature1.webp",
+        "url": "https://aegis-cloudfront-1.tubi.video/dc8bda97-ce9e-4091-b4e8-11254dea4da6/480p-cc/index.m3u8"
+    },
+    {
+        "name": "Love Nature UHD 4K",
+        "category": "lifestyle",
+        "image": "img/ln-logo_peacock_4k.png",
+        "url": "https://d18dyiwu97wm6q.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/LoveNature4K2-prod/playlist.m3u8"
+    },
+    {
+        "name": "Xplore - US",
+        "category": "lifestyle",
+        "image": "img/xplore.png",
+        "url": "https://xlpore-samsungus.amagi.tv/480p-vtt/index.m3u8"
+    },
+    {
+        "name": "Wild Earth",
+        "category": "lifestyle",
+        "image": "img/wildearth.jpg",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8"
+    },
+    {
+        "name": "GoTraveler",
+        "category": "lifestyle",
+        "image": "img/gotraveler.jpg",
+        "url": "https://amg09501-questar-amg09501c1-stirr-us-3094.playouts.now.amagi.tv/amg09501/AMG09501C1/segmented_playlist/0/playlist_fc18f0fd_4f1e4b8e.m3u8"
+    },
+    {
+        "name": "ALTV Thai",
+        "category": "lifestyle",
+        "image": "img/altv4.jpg",
+        "url": "https://thaipbs-ujxrch.cdn.byteark.com/live/playlist_1080p/index.m3u8"
+    },
+    {
+        "name": "Tastemade",
+        "category": "lifestyle",
+        "image": "img/tastemade.jpg",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00047-tastemade-tmintlaus-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "Tastemade Travel",
+        "category": "lifestyle",
+        "image": "img/tastemade_travel.jpg",
+        "url": "https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8"
+    },
+    {
+        "name": "Taiwan Plus",
+        "category": "lifestyle",
+        "image": "img/tiwanplus1.jpg",
+        "url": "https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8"
+    },
+    {
+        "name": "Travel XP",
+        "category": "lifestyle",
+        "image": "img/TravelxpHD.jpg",
+        "url": "https://travelxp-travelxp-1-eu.xiaomi.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Wonder",
+        "category": "lifestyle",
+        "image": "img/wonder.webp",
+        "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "Popstar!",
+        "category": "lifestyle",
+        "image": "img/popstar.jpeg",
+        "url": "https://linear-10.frequency.stream/dist/zype/10/hls/master/playlist.m3u8"
+    },
+    {
+        "name": "InSight - India",
+        "category": "lifestyle",
+        "image": "img/insight_india.jpg",
+        "url": "https://insighttv-samsungindia.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "InBites",
+        "category": "lifestyle",
+        "image": "img/insight_inbites.jpg",
+        "url": "https://inshort-samsungindia.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "InTrouble",
+        "category": "lifestyle",
+        "image": "img/insight_introuble.jpg",
+        "url": "https://introuble-samsungindia.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "InWild",
+        "category": "lifestyle",
+        "image": "img/insight_inwild.jpg",
+        "url": "https://inwild-samsungindia.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "InWonder",
+        "category": "lifestyle",
+        "image": "img/Insight_inwonder.jfif",
+        "url": "https://inwonder-samsungindia.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "Real Stories",
+        "category": "lifestyle",
+        "image": "img/realstories.jpg",
+        "url": "https://lds-realstories-samsungau.amagi.tv/playlist720-p.m3u8"
+    },
+    {
+        "name": "Unsolved Mystries",
+        "category": "lifestyle",
+        "image": "img/unsolved-mysteries.avif",
+        "url": "https://livetv-fa.tubi.video/unsolved-mysteries/index_4.m3u8"
+    },
+    {
+        "name": "History 365",
+        "category": "lifestyle",
+        "image": "img/history.jpg",
+        "url": "https://da8eq3kpws4wh.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qwqfh4ecsmf30/7f1c6847-381e-477d-9bda-b62f74400ee0/3.m3u8"
+    },
+    {
+        "name": "Scientology Network",
+        "category": "lifestyle",
+        "image": "img/scientology.webp",
+        "url": "https://stream6.scientology.org/stream/hls_960x540_2000k.m3u8?offset=30"
+    },
+    {
+        "name": "Revolt",
+        "category": "lifestyle",
+        "image": "img/revolt.jpg",
+        "url": "https://livetv-fa.tubi.video/revolt/playlistR480p.m3u8"
+    },
+    {
+        "name": "Reelz",
+        "category": "lifestyle",
+        "image": "img/reelz.jpg",
+        "url": "https://bcovlive-a.akamaihd.net/rc21a8bc6455344c699a06e9220fe2748/us-west-2/us-west-2/5245389775001/profile_2/chunklist.m3u8"
+    },
+    {
+        "name": "Smithsonian - US",
+        "category": "lifestyle",
+        "image": "img/smithsonian.jpg",
+        "url": "https://smithsonianaus-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "Timeline - History",
+        "category": "lifestyle",
+        "image": "img/timeline_tv.jpg",
+        "url": "https://lds-timeline-plex.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "So...Real",
+        "category": "lifestyle",
+        "image": "img/so_real.png",
+        "url": "https://soreal-tcl.amagi.tv/480p/index.m3u8"
+    },
+    {
+        "name": "Rouge TV",
+        "category": "lifestyle",
+        "image": "img/rouge-tv.jpg",
+        "url": "https://edge.vedge.infomaniak.com/livecast/ik:event/playlist.m3u8"
+    },
+    {
+        "name": "Your Time - Iran",
+        "category": "fun",
+        "image": "img/yourtime.jpg",
+        "url": "https://hls.yourtime.live/hls/stream.m3u8"
+    },
+    {
+        "name": "Vice East",
+        "category": "music",
+        "image": "img/vice_tv.png",
+        "url": "https://d2do1g43aq7264.cloudfront.net/playlist.m3u8"
+    },
+    {
+        "name": "Young Hollywood",
+        "category": "lifestyle",
+        "image": "img/young_hollywood.webp",
+        "url": "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "Dubai TV",
+        "category": "movies",
+        "image": "img/dubaiTV.png",
+        "url": "https://dmieigthvllta.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/chunklist_b8500000.m3u8"
+    },
+    {
+        "name": "Dubai One",
+        "category": "movies",
+        "image": "img/dubaiOne1.jpg",
+        "url": "https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist_b1800000.m3u8"
+    },
+    {
+        "name": "K+ - South Korea",
+        "category": "movies",
+        "image": "img/k-plus.png",
+        "url": "https://hlive.ktv.go.kr/live/klive_h.stream/chunklist_w1812979181.m3u8"
+    },
+    {
+        "name": "Wu Tang Collection",
+        "category": "movies",
+        "image": "img/WuTangCollection.png",
+        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=73"
+    },
+    {
+        "name": "Charge!",
+        "category": "movies",
+        "image": "img/Charge.jpg",
+        "url": "http://content.uplynk.com/channel/37eb732888614810b512fdd82604244e.m3u8"
+    },
+    {
+        "name": "AMG TV",
+        "category": "movies",
+        "image": "img/amg-tv.png",
+        "url": "https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8"
+    },
+    {
+        "name": "Ion",
+        "category": "movies",
+        "image": "img/ion-tv.png",
+        "url": "https://apollo.production-public.tubi.io/live/ac-ion.m3u8"
+    },
+    {
+        "name": "Ion Plus",
+        "category": "movies",
+        "image": "img/ion-plus.jpg",
+        "url": "https://apollo.production-public.tubi.io/live/ac-ion-plus.m3u8"
+    },
+    {
+        "name": "Ion mystries",
+        "category": "movies",
+        "image": "img/ionmystries.avif",
+        "url": "https://scripps-ionmystery-1-us.xumo.wurl.tv/playlist_4300k.m3u8"
+    },
+    {
+        "name": "Electric Now",
+        "category": "movies",
+        "image": "img/electric-now2.png",
+        "url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-electricnow/CDN/1280x720_1861200/chunklist.m3u8"
+    },
+    {
+        "name": "AMC",
+        "category": "movies",
+        "image": "img/amc1.webp",
+        "url": "https://bcovlive-a.akamaihd.net/ba853de442c140b7b3dc020001597c0a/us-east-1/6245817279001/profile_0/chunklist.m3u8"
+    },
+    {
+        "name": "AMC All Weddings",
+        "category": "movies",
+        "image": "img/amc2.jpg",
+        "url": "https://d85lu9l3axp7b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-49b4g6287mnav/playlist.m3u8"
+    },
+    {
+        "name": "AMC TV Stories",
+        "category": "movies",
+        "image": "img/amc3.webp",
+        "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e8254118601b80007b4b7ae/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5e8254118601b80007b4b7ae&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=135&terminate=false&userId="
+    },
+    {
+        "name": "AMC Rush",
+        "category": "movies",
+        "image": "img/amc4.jpg",
+        "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "A&E - Cold Case",
+        "category": "movies",
+        "image": "img/ae-coldcase.webp",
+        "url": "https://apollo.production-public.tubi.io/live/ac-cold-case-files.m3u8"
+    },
+    {
+        "name": "Now This",
+        "category": "movies",
+        "image": "img/now-this.avif",
+        "url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxnowthis/CDN/playlist.m3u8"
+    },
+    {
+        "name": "BBC America",
+        "category": "movies",
+        "image": "img/bbc.jpg",
+        "url": "https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8"
+    },
+    {
+        "name": "Filmstreams",
+        "category": "movies",
+        "image": "img/DundeeTheater.jpg",
+        "url": "https://spi-filmstream-1-in.samsung.wurl.tv/3000.m3u8"
+    },
+    {
+        "name": "Filmrise",
+        "category": "movies",
+        "image": "img/filmrise.jpg",
+        "url": "https://apollo.production-public.tubi.io/live/ac-filmrise-horror.m3u8"
+    },
+    {
+        "name": "The Archive",
+        "category": "movies",
+        "image": "img/thearchive.png",
+        "url": "https://dai.google.com/linear/hls/pb/event/MdbYPXWRStmMq1DaQhsBUw/stream/5fc310e8-c098-40ef-b0e8-d45792152dc7:TPE/variant/4f3a1626fb28cbb8fba296c984d881d6/bandwidth/550000.m3u8"
+    },
+    {
+        "name": "Cine Life",
+        "category": "movies",
+        "image": "img/cinelife.jpg",
+        "url": "https://magnolia-cinelife.amagi.tv/hls/amagi_hls_data_magnoliaA-cinelife-oando/CDN/playlist.m3u8"
+    },
+    {
+        "name": "Cine View",
+        "category": "movies",
+        "image": "img/Cineview_1000px_new-round.png",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-rialto-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "RCM modern times",
+        "category": "news",
+        "image": "img/rcm.avif",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-rialto-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "Action Hollywood",
+        "category": "movies",
+        "image": "img/actionHollywood.avif",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "Rakuten Viki",
+        "category": "movies",
+        "image": "img/rakutenviki.png",
+        "url": "https://newidco-rakutenviki-2-eu.xiaomi.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Rakuten Family",
+        "category": "movies",
+        "image": "img/rakuten1.jpg",
+        "url": "https://rakuten-family-12-fi.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Rakuten Family - Sweden",
+        "category": "movies",
+        "image": "img/rakuten2.jpg",
+        "url": "https://rakuten-family-9-se.samsung.wurl.tv/2000.m3u8"
+    },
+    {
+        "name": "Rakuten Family - UK",
+        "category": "movies",
+        "image": "img/rakuten3.jpg",
+        "url": "https://rakuten-family-1-eu.rakuten.wurl.tv/2000.m3u8"
+    },
+    {
+        "name": "Rakuten Top Movies UK",
+        "category": "movies",
+        "image": "img/rakuten4.jpg",
+        "url": "https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/9a70ceec-f09b-4b71-9a99-171e0845cfb9/5.m3u8"
+    },
+    {
+        "name": "CGTN",
+        "category": "news",
+        "image": "img/cgtnNews.jpg",
+        "url": "https://english-livebkali.cgtn.com/live/encgtn_1.m3u8"
+    },
+    {
+        "name": "CGTN Documentary",
+        "category": "news",
+        "image": "img/cgtnDocumantry.jpg",
+        "url": "https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8"
+    },
+    {
+        "name": "Newsmax",
+        "category": "news",
+        "image": "img/newsmax.jpg",
+        "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index_720.m3u8"
+    },
+    {
+        "name": "Africanews",
+        "category": "news",
+        "image": "img/africanews.jpg",
+        "url": "https://rakuten-africanews-1-pt.samsung.wurl.tv/manifest/aa470ffe77fc77b53f028fb6d9a9fe0f.m3u8"
+    },
+    {
+        "name": "CNN",
+        "category": "news",
+        "image": "img/cnn.webp",
+        "url": "https://cnn-cnninternational-1-eu.rakuten.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "NBC",
+        "category": "news",
+        "image": "img/nbc.webp",
+        "url": "https://livetv-fa.tubi.video/nbc-news-now/master_4.m3u8"
+    },
+    {
+        "name": "BBC - news",
+        "category": "news",
+        "image": "img/bbc-studios2.jpg",
+        "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
+    },
+    {
+        "name": "CBS News",
+        "category": "news",
+        "image": "img/cbs_news.jpg",
+        "url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+    },
+    {
+        "name": "Fox Now",
+        "category": "news",
+        "image": "img/fox_now.webp",
+        "url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-xumo-nbcnewsnow/CDN/master.m3u8"
+    },
+    {
+        "name": "Tagesschau - Germany",
+        "category": "news",
+        "image": "img/tagesschau.jpeg",
+        "url": "https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master.m3u8"
+    },
+    {
+        "name": "DW - Deutsche Welle News",
+        "category": "news",
+        "image": "img/dw1.jpg",
+        "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    },
+    {
+        "name": "RT - Russia Today",
+        "category": "news",
+        "image": "img/rt1.jpg",
+        "url": "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8"
+    },
+    {
+        "name": "RT - Russia Documentary",
+        "category": "news",
+        "image": "img/rt2.jpg",
+        "url": "https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8"
+    },
+    {
+        "name": "ABC - Australia",
+        "category": "news",
+        "image": "img/abc.jpg",
+        "url": "https://x-stor-ep-dis-news.uplynk.com/ause/slices/2f8/a4e18e29d9624114a7eac2829aac559e/2f86488a5f72409984659f25076263b6/D000008CA.ts?pbs=96715b6549de4a04afd029daa3a84c07&_jt=l&chid=3324f2467c414329b3b0cc5cd987b6be&cloud=aws&cdn=ep&si=0"
+    },
+    {
+        "name": "Euro News - France",
+        "category": "news",
+        "image": "img/euronews.webp",
+        "url": "https://rakuten-euronews-1-nl.samsung.wurl.tv/66037cf47c8df41335fbf42b1b1b9e7f.m3u8"
+    },
+    {
+        "name": "TV5 Mongolia",
+        "category": "news",
+        "image": "img/tv5.jpg",
+        "url": "https://cdn2.skygo.mn/live/disk1/TV5HD/HLS-FTA/TV5HD.m3u8"
+    },
+    {
+        "name": "SKY News - UK",
+        "category": "news",
+        "image": "img/sky.webp",
+        "url": "https://www.youtube-nocookie.com/embed/oJUvTVdTMyY"
+    },
+    {
+        "name": "Al Jazeera",
+        "category": "news",
+        "image": "img/aijazeera.jpeg",
+        "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8"
+    },
+    {
+        "name": "TRT World - Turkey",
+        "category": "news",
+        "image": "img/trt.jpg",
+        "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+    },
+    {
+        "name": "CNA - Singapore",
+        "category": "news",
+        "image": "img/cna.jpg",
+        "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+    },
+    {
+        "name": "NHK - Japan",
+        "category": "news",
+        "image": "img/nhk.jpg",
+        "url": "https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index_1M.m3u8"
+    },
+    {
+        "name": "Arirang - Korea",
+        "category": "news",
+        "image": "img/arirang.jpg",
+        "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8"
+    },
+    {
+        "name": "Little Dot Studio - Dust",
+        "category": "news",
+        "image": "img/littledotstudions.jpg",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "Kartoon Channel!",
+        "category": "news",
+        "image": "img/kartoonchannel.jpg",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "Motorvision",
+        "category": "news",
+        "image": "img/motorvision.jpg",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01329-otterainc-motorvisionnz-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "FTV",
+        "category": "news",
+        "image": "img/ftv_men.jpg",
+        "url": "https://fashiontv-fashiontv-5-nl.samsung.wurl.tv/playlist_1920x1080_4200k.m3u8"
+    },
+    {
+        "name": "Wellbeing TV",
+        "category": "news",
+        "image": "img/wellbeing.jpg",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8"
+    },
+    {
+        "name": "The Guardian - Rakuten",
+        "category": "news",
+        "image": "img/thegaurdian.png",
+        "url": "https://rakuten-guardian-1-nl.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Discover Film",
+        "category": "news",
+        "image": "img/discoverFilm.avif",
+        "url": "https://discoverfilm-discoverfilm-1-nl.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Movie fone.",
+        "category": "news",
+        "image": "img/moviefone.jpg",
+        "url": "https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Reuters Now",
+        "category": "news",
+        "image": "img/reuters.jpg",
+        "url": "https://reuters-reutersnow-1-nl.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Revry",
+        "category": "lifestyle",
+        "image": "img/revry.jpg",
+        "url": "https://4aafa23ec0a6477ca31466bd83a115a4.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-43-REVRY2-GALXY/mt/galxy/43/hls/master/playlist.m3u8"
+    },
+    {
+        "name": "Alien Nation",
+        "category": "fun",
+        "image": "img/alienation.jpg",
+        "url": "https://livetv-fa.tubi.video/alien-nation/playlistR_480p.m3u8"
+    },
+    {
+        "name": "Always Funny",
+        "category": "fun",
+        "image": "img/alwaysfunny.png",
+        "url": "https://linear-12.frequency.stream/dist/stirr/12/hls/master/playlist.m3u8"
+    },
+    {
+        "name": "Always Funny Pranks & Fails",
+        "category": "fun",
+        "image": "img/alwaysfunny_prank.jpg",
+        "url": "https://linear-863.frequency.stream/dist/stirr/863/hls/master/playlist.m3u8"
+    },
+    {
+        "name": "Just for Laugh Gags",
+        "category": "fun",
+        "image": "img/justforlaugh.jpg",
+        "url": "https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/6093f48c95132a00075fd859/master.m3u8?advertisingId=%7BPSID%7D&appVersion=unknown&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown&embedPartner=samsung-tvplus&profileFloor=&profileLimit=&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&us_privacy=1YNY"
+    },
+    {
+        "name": "Pet Club",
+        "category": "news",
+        "image": "img/petclub.jpg",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8"
+    },
+    {
+        "name": "The Pet Collective - US",
+        "category": "fun",
+        "image": "img/petcollective_us.jpg",
+        "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bb1ad55268cae539bcedb08/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5bb1ad55268cae539bcedb08&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=637&terminate=false&userId="
+    },
+    {
+        "name": "The Pet Collective - International",
+        "category": "fun",
+        "image": "img/petcollective_inter.jpg",
+        "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "The Pet Collective - India",
+        "category": "fun",
+        "image": "img/petcollective3.png",
+        "url": "https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Fail Army - International",
+        "category": "fun",
+        "image": "img/failarmy_inter.webp",
+        "url": "https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+        "name": "Fail Army - Canada",
+        "category": "fun",
+        "image": "img/failarmy1.jpg",
+        "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/3000.m3u8"
+    },
+    {
+        "name": "People are Awesome",
+        "category": "fun",
+        "image": "img/peopleareawe1.webp",
+        "url": "https://jukin-peopleareawesome-2-ca.samsung.wurl.tv/2000.m3u8"
+    },
+    {
+        "name": "WeatherSpy - Amagi",
+        "category": "fun",
+        "image": "img/weatherspy_amagi.png",
+        "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/3000.m3u8"
+    },
+    {
+        "name": "Red Bull",
+        "category": "fun",
+        "image": "img/redd_bull.jpg",
+        "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+    },
+    {
+        "name": "Stingray - Naturescape",
+        "category": "fun",
+        "image": "img/stingray_naturescape.jpg",
+        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/1751200/manifest.m3u8"
+    },
+    {
+        "name": "Loupe 4K",
+        "category": "music",
+        "image": "img/loupe.png",
+        "url": "https://d2dw21aq0j0l5c.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/LoupeArt-prod/playlist.m3u8"
+    },
+    {
+        "name": "Stingray Rock Alternative Live",
+        "category": "music",
+        "image": "img/stingray_rock_alternative_live.webp",
+        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/86c450ed-9e6a-3c4f-9b87-08174d04fab6/690800/manifest.m3u8"
+    },
+    {
+        "name": "Stingray Classic Rock Live",
+        "category": "music",
+        "image": "img/stingray_classic_rock_live.jpg",
+        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/91f1e420-bb65-3ca7-97bd-d01df1ad4df1/690800/manifest.m3u8"
+    },
+    {
+        "name": "Stingray K-Pop",
+        "category": "music",
+        "image": "img/stingray_euro_hits_live.webp",
+        "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/7f580049-e104-34da-bf75-65c1708e6c1f/690800/manifest.m3u8"
+    },
+    {
+        "name": "Stingray Hit List",
+        "category": "music",
+        "image": "img/stingray80.jfif",
+        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/7f5c4019-53d1-3ece-aad4-eeab2919c146/690800/manifest.m3u8"
+    },
+    {
+        "name": "Stingray Soul Storm",
+        "category": "music",
+        "image": "img/stingrayhits.jpg",
+        "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/33357341-efb9-3b26-b81b-f78a0f4b7617/690800/manifest.m3u8"
+    },
+    {
+        "name": "Stingray CMusic",
+        "category": "music",
+        "image": "img/stingraymusic.jfif",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/1751200/manifest.m3u8"
+    },
+    {
+        "name": "Stingray Karaoke",
+        "category": "music",
+        "image": "img/stingraykaraoke1.jpg",
+        "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/c92ba6bd-21aa-39b1-8f4a-8d02bef17886/1751200/manifest.m3u8"
+    },
+    {
+        "name": "Stingray Nothin' But 90s",
+        "category": "music",
+        "image": "img/StingrayKaraoke2.jpg",
+        "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/f5102ca4-edd7-30ac-a357-877f60db023b/690800/manifest.m3u8"
+    },
+    {
+        "name": "Afrobeats - UK",
+        "category": "music",
+        "image": "img/afrobeats.webp",
+        "url": "https://stream.ecable.tv/afrobeats/index.m3u8"
+    },
+    {
+        "name": "THT Music - Russia",
+        "category": "music",
+        "image": "img/tnt.webp",
+        "url": "https://tntmsmotr.mediacdn.ru/cdn/smotr/playlist_hdhigh.m3u8"
+    },
+    {
+        "name": "Muzzik OKK - Serbia",
+        "category": "music",
+        "image": "img/muzzik.png",
+        "url": "https://muzzik-live.morescreens.com/mts-2/playlist.m3u8"
+    },
+    {
+        "name": "KroneHit - Austria",
+        "category": "music",
+        "image": "img/Kronehit.png",
+        "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8"
+    },
+    {
+        "name": "Pop Media",
+        "category": "music",
+        "image": "img/popmedia.jpg",
+        "url": "https://v4.tustreaming.cl/poptv/playlist.m3u8"
+    },
+    {
+        "name": "teve.cat - France",
+        "category": "music",
+        "image": "img/canal4.jpg",
+        "url": "https://limited35.todostreaming.es/live/mitjans-livestream.m3u8"
+    },
+    {
+        "name": "Zerouno - Italy",
+        "category": "music",
+        "image": "img/Zerouno.jpg",
+        "url": "http://5db313b643fd8.streamlock.net:1935/ZerounoTV/ZerounoTV/playlist.m3u8"
+    },
+    {
+        "name": "Worldwide Muzzik - Serbia",
+        "category": "music",
+        "image": "img/wwm.png",
+        "url": "https://muzzik-live.morescreens.com/mts-5/playlist.m3u8"
+    },
+    {
+        "name": "VEVO 80s",
+        "category": "music",
+        "image": "img/vevo-channel.webp",
+        "url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxvevo80s/CDN/playlist.m3u8"
+    },
+    {
+        "name": "VEVO Pop",
+        "category": "music",
+        "image": "img/vevo_pop.webp",
+        "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
+    },
+    {
+        "name": "VH1",
+        "category": "music",
+        "image": "img/vh1.jpg",
+        "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d71561df6f2e6d0b6493bf5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1021-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e1d0f143-568e-4ded-ab2f-4285d4a8ae11"
+    },
+    {
+        "name": "MTV - US",
+        "category": "music",
+        "image": "img/mtv.jpg",
+        "url": "https://streamer1.nexgen.bz/MTV/tracks-v1a1/mono.m3u8"
+    },
+    {
+        "name": "Circle",
+        "category": "music",
+        "image": "img/circle.avif",
+        "url": "https://circle-samsung.amagi.tv/playlist.m3u8"
+    },
+    {
+        "name": "PTC Dhol",
+        "category": "music",
+        "image": "img/ptc_dhol.png",
+        "url": "https://streaming.ptcplay.com/ptcdholtvINOne/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Chak De IND",
+        "category": "music",
+        "image": "img/ptc_chak_de_ind.png",
+        "url": "https://streaming.ptcplay.com/ptcchakdeINONE/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Chak De Canada",
+        "category": "music",
+        "image": "img/PTC-Chakde.jpg",
+        "url": "https://streaming.ptcplay.com/ptcchakdeusONE/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Simran",
+        "category": "music",
+        "image": "img/PTC_Simran.jpg",
+        "url": "https://streaming.ptcplay.com/ptcSimranINOne/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Gold",
+        "category": "music",
+        "image": "img/ptc_punjabi_gold.jpg",
+        "url": "https://streaming.ptcplay.com/ptcpunjabiGoldINOne/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Music",
+        "category": "music",
+        "image": "img/ptc_music.jpg",
+        "url": "https://streaming.ptcplay.com/ptcMusicINOne/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Punjabi IND",
+        "category": "music",
+        "image": "img/ptc_punjabi1.jpg",
+        "url": "https://streaming.ptcplay.com/ptcPunjabiINOne/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Punjabi One",
+        "category": "music",
+        "image": "img/ptc_punjabi_one.png",
+        "url": "https://streaming.ptcplay.com/ptcpunjabiujONE/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC Punjabi Canada",
+        "category": "music",
+        "image": "img/ptc_canada.jpg",
+        "url": "https://streaming.ptcplay.com/ptcpunjabiUSone/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC News IND",
+        "category": "music",
+        "image": "img/ptc_news_ind.png",
+        "url": "https://streaming.ptcplay.com/PTCNEWSINONE/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "PTC News US",
+        "category": "news",
+        "image": "img/ptc_news_live.jpg",
+        "url": "https://streaming.ptcplay.com/ptcnewsusONE/smil:Live.smil/playlist.m3u8"
+    },
+    {
+        "name": "Radio Caravan US",
+        "category": "internetradio",
+        "image": "img/radio_caravan.jpg",
+        "url": "https://stream.voxx.pro/radio/8260/radio.mp3"
+    },
+    {
+        "name": "Radio City Smaran",
+        "category": "internetradio",
+        "image": "img/radiocity_smaran.jpg",
+        "url": "https://stream.zeno.fm/wv1c9m5zrf9uv"
+    },
+    {
+        "name": "Shemaroo Bhakti",
+        "category": "internetradio",
+        "image": "img/sheemaro_bhakti.jfif",
+        "url": "https://stream-149.zeno.fm/utb5up4qbpqtv?zs=VCRc1Hk9SvupS8vtCPSBmA"
+    },
+    {
+        "name": "Kirtan Mandali - Vrndavan",
+        "category": "internetradio",
+        "image": "img/kirtan_24hours.jpg",
+        "url": "https://server.24hourkirtan.fm:8000/128k.mp3"
+    },
+    {
+        "name": "Bhakti Sangeet",
+        "category": "internetradio",
+        "image": "img/Bhakti_Sangeet.jpg",
+        "url": "https://stream.zeno.fm/ut3kgm1vsa0uv"
+    },
+    {
+        "name": "Bhajan Rajasthani",
+        "category": "internetradio",
+        "image": "img/rajasthanibhajan.jpg",
+        "url": "https://stream.zeno.fm/4ukvgz7ydy8uv"
+    },
+    {
+        "name": "Khamma Gani Rajasthan",
+        "category": "internetradio",
+        "image": "img/khammagani.jpg",
+        "url": "https://stream.zeno.fm/cc9ez9yydy8uv"
+    },
+    {
+        "name": "Radio Haryanvi",
+        "category": "internetradio",
+        "image": "img/radioharyana.jpg",
+        "url": "http://weareharyanvi.com:8000/listen"
+    },
+    {
+        "name": "Gurgaon Ki Awaaz",
+        "category": "internetradio",
+        "image": "img/gurgaon_ki_awaz.jpg",
+        "url": "https://gurgaonradio.out.airtime.pro/gurgaonradio_a"
+    },
+    {
+        "name": "FM 91.1 - Radio City",
+        "category": "internetradio",
+        "image": "img/loveguru2.jpg",
+        "url": "https://prclive1.listenon.in/"
+    },
+    {
+        "name": "FM 92.7 - BIG FM - Tamil",
+        "category": "internetradio",
+        "image": "img/bigfm927.jfif",
+        "url": "https://stream.zeno.fm/r2gn1pgm4qruv"
+    },
+    {
+        "name": "FM 98.3 - Radio Mirchi",
+        "category": "internetradio",
+        "image": "img/radio_mirchi.jpg",
+        "url": "https://listen.openstream.co/4603/audio"
+    },
+    {
+        "name": "Sound Asia - Nairobi",
+        "category": "internetradio mp3",
+        "image": "img/fm_soundasia1.jpg",
+        "url": "http://41.72.210.222:88/stream"
+    },
+    {
+        "name": "Humm FM 1 - Dubai",
+        "category": "internetradio",
+        "image": "img/humm_fm.jpg",
+        "url": "https://digitalstreams.mediaworks.nz/humm_net_icy"
+    },
+    {
+        "name": "Ujala Radio - Netherlands",
+        "category": "internetradio",
+        "image": "img/fm_Ujalas-Mela-On-Tour-85.jpg",
+        "url": "https://server4.ujala.nl/stream/2/listen.mp3"
+    },
+    {
+        "name": "Tune India - Australia",
+        "category": "internetradio",
+        "image": "img/tuneindia.jpg",
+        "url": "https://s2.radio.co/se5e166e2f/listen"
+    },
+    {
+        "name": "Tarana Radio - New Zealand",
+        "category": "internetradio",
+        "image": "img/radio_tarana.jpg",
+        "url": "https://peridot.streamguys1.com:7150/Tarana.aac"
+    },
+    {
+        "name": "Radio Amber, Bangladesh",
+        "category": "internetradio",
+        "image": "img/RadioAmber.png",
+        "url": "https://radio.jagobd.com:444/radio/radioamber.stream/icecast.audio"
+    },
+    {
+        "name": "Desi Radio - UK",
+        "category": "radio mp3",
+        "image": "img/radio_desi_uk.webp",
+        "url": "https://desi.canstream.co.uk:8001/live.mp3"
+    },
+    {
+        "name": "Asian Star - UK",
+        "category": "radio mp3",
+        "image": "img/radio_asianstar.jpeg",
+        "url": "https://radio.canstream.co.uk:9067/live.mp3"
+    },
+    {
+        "name": "Fever FM 107.3 UK",
+        "category": "internetradio",
+        "image": "img/fm_fever1073_uk.png",
+        "url": "https://radio.canstream.co.uk:8115/live.mp3"
+    },
+    {
+        "name": "Olive - Qatar",
+        "category": "internetradio",
+        "image": "img/fm_olive_qatar.jpg",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3"
+    },
+    {
+        "name": "Radio Fiji Two",
+        "category": "radio mp3",
+        "image": "img/fm_fijitwo.jpg",
+        "url": "https://peridot.streamguys1.com:7150/RFTwo"
+    },
+    {
+        "name": "Fun Radio",
+        "category": "internetradio",
+        "image": "img/fm_funradio.jpg",
+        "url": "http://icecast.funradio.fr:80/fun-1-44-128"
+    },
+    {
+        "name": "Instrumental Music Radio",
+        "category": "internetradio",
+        "image": "img/fm_instrument_hit.jpg",
+        "url": "https://azuracast.vibesounds.in:8030/radio.mp3"
+    },
+    {
+        "name": "FM 100.1 - Vividh Bharti",
+        "category": "internetradio",
+        "image": "img/fm_air_vividh_bharti.jpg",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/chunklist.m3u8"
+    },
+    {
+        "name": "FM 102.6 - AIR Rainbow",
+        "category": "internetradio",
+        "image": "img/fm_air_rainbow.jpg",
+        "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio004_Auto.m3u8"
+    },
+    {
+        "name": "FM 106.4 - AIR Gold",
+        "category": "internetradio",
+        "image": "img/fm_air_gold.jfif",
+        "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio005_Auto.m3u8"
+    },
+    {
+        "name": "Bolly FM - West Bengal",
+        "category": "internetradio",
+        "image": "img/fm_radiobolly.png",
+        "url": "https://stream.zeno.fm/zu59ykebs2zuv"
+    },
+    {
+        "name": "Oye India",
+        "category": "internetradio",
+        "image": "img/fm_oye_1048.jpg",
+        "url": "https://stream.zeno.fm/cgrwb1hd4v8uv"
+    },
+    {
+        "name": "Hits Bollywood",
+        "category": "internetradio",
+        "image": "img/fm_hits_bollywood.jpg",
+        "url": "https://node-14.zeno.fm/rqqps6cbe3quv?rj-ttl=5&rj-tok=AAABccQyYG8AGJ3KW_903AafBw"
+    },
+    {
+        "name": "Desi World - CA, US",
+        "category": "radio mp3",
+        "image": "img/fm_desiworld.jpg",
+        "url": "https://stream.zeno.fm/4mbfcn4mf24tv"
+    },
+    {
+        "name": "Desi Maska - Chicago",
+        "category": "radio mp3",
+        "image": "img/fm_desimaska.jpg",
+        "url": "https://ample.radiojar.com/q9rymqdbeyduv"
+    },
+    {
+        "name": "Radio 90.5 FM",
+        "category": "internetradio mp3",
+        "image": "img/fm_radio905.jpg",
+        "url": "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    },
+    {
+        "name": "Bollywood Now - UAE",
+        "category": "internetradio",
+        "image": "img/bollywoodnow.jpg",
+        "url": "https://drive.uber.radio/uber/bollywoodnow/icecast.audio"
+    },
+    {
+        "name": "Lyca Radio 1458 AM",
+        "category": "internetradio",
+        "image": "img/fm_lycaradio.jpg",
+        "url": "https://ads-direct.sharp-stream.com/1458.mp3"
+    },
+    {
+        "name": "Spice - UK",
+        "category": "radio mp3",
+        "image": "img/fm_spiceUK1.jpg",
+        "url": "https://spice988fm.radioca.st/stream"
+    },
+    {
+        "name": "Fun Asia - Los Angeles",
+        "category": "internetradio",
+        "image": "img/funAsia_la.png",
+        "url": "http://funasia.streamguys1.com/live11"
+    },
+    {
+        "name": "Big FM - Fun Asia",
+        "category": "internetradio",
+        "image": "img/fm_bigfm1049.png",
+        "url": "https://funasia.streamguys1.com/live4"
+    },
+    {
+        "name": "LUV DALLAS- 104.9 FM HD-4 - Fun Asia",
+        "category": "internetradio",
+        "image": "img/fm_luv_dallas.png",
+        "url": "http://funasia.streamguys1.com/live10"
+    },
+    {
+        "name": "Bombay Beats - 1 FM",
+        "category": "internetradio",
+        "image": "img/fm_onefm_bombaybeats.png",
+        "url": "https://strmreg.1.fm/bombaybeats_mobile_mp3"
+    },
+    {
+        "name": "Classic Rock - 1 FM",
+        "category": "internetradio",
+        "image": "img/fm_1.fm-classic.png",
+        "url": "https://strm112.1.fm/crock_mobile_mp3"
+    },
+    {
+        "name": "Party Zone 90s - 1 FM",
+        "category": "internetradio",
+        "image": "img/fm_1.fm-clubRadio.png",
+        "url": "https://strm112.1.fm/partyzone90s_mobile_mp3"
+    },
+    {
+        "name": "High Voltage - 1 FM",
+        "category": "internetradio",
+        "image": "img/fm_1.fm-thechilloutlounge.png",
+        "url": "https://strm112.1.fm/highvoltage_mobile_mp3"
+    },
+    {
+        "name": "Movie    - 1 FM",
+        "category": "internetradio",
+        "image": "img/fm_OneClub.jpg",
+        "url": "https://strm112.1.fm/moviesoundtracks_mobile_mp3"
+    },
+    {
+        "name": "Fusion Life Radio",
+        "category": "internetradio",
+        "image": "img/fm_fusion.jpeg",
+        "url": "https://c28.radioboss.fm:18046/stream"
+    },
+    {
+        "name": "VDesi",
+        "category": "internetradio",
+        "image": "img/fm_vdesi2.jpg",
+        "url": "https://ice66.securenetsystems.net/WVDESI"
+    },
+    {
+        "name": "The End",
+        "category": "welcome notavailable",
+        "image": "img/radio-nasha.jpg",
+        "url": "img/1-bus-talking.mp3"
+    }
+]

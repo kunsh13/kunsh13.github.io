@@ -1,0 +1,128 @@
+[
+    {
+        "name": "Welcome",
+        "category": "welcome",
+        "image": "img/welcome1.jpg",
+        "url": "img/1-airport-uk.mp3"
+    },
+    {
+        "name": "Aaj Tak",
+        "category": "news",
+        "image": "img/aajtak.webp",
+        "url": "https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "Aaj Tak HD",
+        "category": "news",
+        "image": "img/aajtakhd.jpg",
+        "url": "https://aajtakhdlive-amd.akamaized.net/hls/live/2014415/aajtakhd/aajtakhdlive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "ABP Hindi",
+        "category": "news",
+        "image": "img/abp.jpg",
+        "url": "https://abplivetv.pc.cdn.bitgravity.com/httppush/abp_livetv/abp_abpnews/master_720.m3u8"
+    },
+    {
+        "name": "ABP Ganga",
+        "category": "news",
+        "image": "img/abp_ganga.webp",
+        "url": "https://abplivetv.akamaized.net/hls/live/2043013/ganga/master.m3u8"
+    },
+    {
+        "name": "Zee News",
+        "category": "news",
+        "image": "img/zeenews.jpg",
+        "url": "https://dknttpxmr0dwf.cloudfront.net/index_2.m3u8"
+    },
+    {
+        "name": "Zee Hindustan",
+        "category": "news",
+        "image": "img/zeehindustan.jpg",
+        "url": "https://d1hp2yai3k4ork.cloudfront.net/index_4.m3u8"
+    },
+    {
+        "name": "Zee Uttar Pradesh Uttarakhand",
+        "category": "news",
+        "image": "img/zeeuttrakhand.jpg",
+        "url": "https://duw35ict5q7th.cloudfront.net/index_3.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2ODg0NDEyMzd9.QsKLoUEWdwCsx1I0Plv54700XOLxdfsOe9v2F8ZSY-g"
+    },
+    {
+        "name": "Good News Today",
+        "category": "news",
+        "image": "img/gnt.jpg",
+        "url": "https://tezlive-amd.akamaized.net/hls/live/2016145/gnt/gntlive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "NewsX",
+        "category": "news",
+        "image": "img/newsx.jpg",
+        "url": "https://indianews.ottlive.co.in/newsx/newsx/tracks-a1/index.fmp4.m3u8"
+    },
+    {
+        "name": "WION Live",
+        "category": "news",
+        "image": "img/wion.jpg",
+        "url": "https://d7x8z4yuq42qn.cloudfront.net/index_5.m3u8"
+    },
+    {
+        "name": "India Today",
+        "category": "news",
+        "image": "img/indiatoday.jpg",
+        "url": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "News 18 India",
+        "category": "news",
+        "image": "img/news18india.jpg",
+        "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8"
+    },
+    {
+        "name": "News 24",
+        "category": "news",
+        "image": "img/news24.webp",
+        "url": "https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8"
+    },
+    {
+        "name": "Times Now",
+        "category": "news",
+        "image": "img/timesnow_navbharat.jpg",
+        "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/live_720p/chunks.m3u8"
+    },
+    {
+        "name": "IBC 24",
+        "category": "news",
+        "image": "img/IBC24.jpg",
+        "url": "https://livetv.ibc24.in/livestream.m3u8"
+    },
+    {
+        "name": "India TV",
+        "category": "news",
+        "image": "img/indiatv2.jpg",
+        "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index_3.m3u8"
+    },
+    {
+        "name": "India News",
+        "category": "news",
+        "image": "img/indianews.webp",
+        "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index_3.m3u8"
+    },
+    {
+        "name": "India 24",
+        "category": "news",
+        "image": "img/Ind24.png",
+        "url": "https://legitpro.co.in/bharat24live/bharat24live/tracks-v1a1/mono.m3u8"
+    },
+    {
+        "name": "Republic World",
+        "category": "news",
+        "image": "img/republiclive.png",
+        "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index_3.m3u8"
+    },
+    {
+        "name": "Republic Hindi",
+        "category": "news",
+        "image": "img/republicbharat.jpg",
+        "url": "https://vg-republictvlive.akamaized.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-275673/94e76cb5-a380-4250-a0b5-6a753158ee85/1.m3u8"
+    }
+]

@@ -1,5 +1,5 @@
 
-<h1 align='center'>🌟 IPTV <a href="https://kunsh13.github.io/"><img src="/img/favicon_round.png" width="40" height="40"></a> 2.3🌟</h1>
+<h1 align='center'>🌟 IPTV <a href="https://kunsh13.github.io/"><img src="/img/favicon_round.png" width="40" height="40"></a> 27.1🌟</h1>
 
 
 <h7 align='left'> An IPTV serivce which I made with help of my Father </h7>
@@ -53,11 +53,11 @@
   <summary>Details</summary>
 
 Journey so far:<br><br>
-I have developed a WIFI Internet radio prototype using Embedded C++ and KaRadio32 opensource library. KaRadio ([Github](https://github.com/karawin/Ka-Radio32) /  [FB](https://www.facebook.com/groups/162949914181385) / [Hackstor.io](https://hackaday.io/project/11570-wifi-webradio-on-esp8266-or-esp32)). 
+I have developed a WIFI Internet radio prototype 2021 using Embedded C++ and KaRadio32 opensource library. KaRadio ([Github](https://github.com/karawin/Ka-Radio32) /  [FB](https://www.facebook.com/groups/162949914181385) / [Hackstor.io](https://hackaday.io/project/11570-wifi-webradio-on-esp8266-or-esp32)). 
 
   * Prototype v1: MCU ESP32 WROOM + 0.9 in OLED I2C Display + DAC VS1053b 24Bit I2S audio processor, 3 Band eq. Porting in Dev kit.
 
-  * Prototype v2: Due to the buffering of streams, I have migrated the project to ESP32 WROVER-B 8 MB SPI PSRAM + 1.4 in OLED I2C Display + PCM5102 32Bit I2S audio processor. I have added AAC and OGG audio streams over the https. Devkit is not available in my region. I have to get the mcu and custom build my own board. No time for PCBway.
+  * Prototype v2: Due to the buffering of streams, I have migrated the project to ESP32 WROVER-B 16 MB SPI PSRAM + 1.4 in OLED I2C Display + PCM5102 32Bit I2S audio processor. I have added AAC and OGG audio streams over the https. Devkit is not available in my region. I have to get the mcu and custom build my own board. No time for PCBway.
 
   * Prototype v3: I am porting the project in LilyGo [TTGO TAudio](https://github.com/LilyGO/TTGO-TAudio). MCU ESP32 WROVER-B + DAC WM8978 I2S 24Bit 5 band eq. As compared to v2 this is a complete Devkit. 
 <br>

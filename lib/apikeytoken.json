@@ -1,0 +1,16 @@
+[
+    {
+        "name": "admin",
+        "token": "abcd1234",
+        "status": "online",
+        "message": "Authentication successful",
+        "chnlcount":""
+    },
+    {
+        "name": "user",
+        "token": "xyz5678",
+        "status": "offline",
+        "message": "Authentication failed",
+        "chnlcount":"8"
+    }
+]
